@@ -8,8 +8,6 @@ services:
     environment:
       MYSQL_ROOT_PASSWORD: pippo
       MYSQL_DATABASE: space_missions
-    ports:
-      - 3309:3306 
     volumes:
       - space_missions_data:/var/lib/mysql
 
