@@ -1,0 +1,17 @@
+# Use root/example as user/password credentials
+
+services:
+
+  mysql:
+    image: mysql:9.5.0
+    container_name: space_mission_mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: pippo
+      MYSQL_DATABASE: space_missions
+    ports:
+      - 3309:3306 
+    volumes:
+      - space_missions_data:/var/lib/mysql
+
+volumes:
+  space_missions_data: 
