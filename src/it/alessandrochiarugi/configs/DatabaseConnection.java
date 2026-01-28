@@ -10,7 +10,7 @@ public class DatabaseConnection {
 	private final static String PORT = "3309";
 	private final static String USER = "root";
 	private final static String PASSWORD = "pippo";
-	private final static String NAME = "space_missions";
+	private final static String NAME = "space_mission";
 	
 	private final static String URL = "jdbc:mysql://"+HOST+":"+PORT+"/"+NAME;
 	

@@ -1,25 +1,23 @@
-# Use root/example as user/password credentials
-
 services:
 
   mysql:
     image: mysql:9.5.0
-    container_name: space_mission_mysql
+    container_name: space_mission_db
     ports:
-            - 3309:3306
+      - "3309:3306"
     environment:
       MYSQL_ROOT_PASSWORD: pippo
-      MYSQL_DATABASE: space_missions
+      MYSQL_DATABASE: space_mission
     volumes:
-      - space_missions_data:/var/lib/mysql
+      - gestione_catalogo_data:/var/lib/mysql
 
   phpmyadmin:
-      image: phpmyadmin
-      restart: always
-      ports:
-        - 8080:80
-      environment:
-        - PMA_ARBITRARY=1
+    image: phpmyadmin
+    restart: always
+    ports:
+      - "8081:80"
+    environment:
+      PMA_ARBITRARY: 1
 
 volumes:
-  space_missions_data: 
+  gestione_catalogo_data:
